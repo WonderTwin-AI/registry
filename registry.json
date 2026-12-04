@@ -62,12 +62,12 @@
       }
     },
     "posthog": {
-      "description": "Simulates the PostHog event capture and feature flag evaluation API surfaces, including single capture, batch capture, and the /decide endpoint.",
+      "description": "Simulates the PostHog ingest and feature flag surfaces: event capture on /capture/, /e/, /batch/, /i/v0/e/ and capture v1, flag evaluation on /flags v2 and v4, the legacy /decide/ and local evaluation definitions, flag create, read, update and soft delete, remote config for the browser SDK, early access features seeded through /admin, and event, person, alias and group inspection through /admin.",
       "repo": "https://github.com/wondertwin-ai/wondertwin",
       "category": "analytics",
       "author": "WonderTwin",
       "tier": "community",
-      "latest": "0.1.0",
+      "latest": "dde594dc4ee0",
       "versions": {
         "0.1.0": {
           "released": "2026-02-18",
@@ -86,6 +86,25 @@
             "linux-amd64": "https://github.com/wondertwin-ai/registry/releases/download/twin-posthog-v0.1.0/twin-posthog-linux-amd64",
             "linux-arm64": "https://github.com/wondertwin-ai/registry/releases/download/twin-posthog-v0.1.0/twin-posthog-linux-arm64"
           }
+        },
+        "dde594dc4ee0": {
+          "released": "2026-12-04",
+          "sdk_package": "github.com/posthog/posthog-go",
+          "sdk_version": "v1.44.1",
+          "tier": "free",
+          "checksums": {
+            "darwin-amd64": "sha256:d7749bf3846f0d61e0ada0766a41f30b0998af157339f3e34c8bd5815cfdd0d1",
+            "darwin-arm64": "sha256:40bc7c922ab557f040962493a91f9b921b5c4e0941760bdfd37f0783181cf13c",
+            "linux-amd64": "sha256:536a27594f0122a00cab7ab86105e9524bae8f7e9d3264e082a925b4c0329d2f",
+            "linux-arm64": "sha256:bd267d1f67f5322e005a3fd2214ac0ec381b0536c6a8f21889a6dda69808b18a"
+          },
+          "binary_urls": {
+            "darwin-amd64": "https://github.com/wondertwin-ai/registry/releases/download/twin-posthog-vdde594dc4ee0/twin-posthog-darwin-amd64",
+            "darwin-arm64": "https://github.com/wondertwin-ai/registry/releases/download/twin-posthog-vdde594dc4ee0/twin-posthog-darwin-arm64",
+            "linux-amd64": "https://github.com/wondertwin-ai/registry/releases/download/twin-posthog-vdde594dc4ee0/twin-posthog-linux-amd64",
+            "linux-arm64": "https://github.com/wondertwin-ai/registry/releases/download/twin-posthog-vdde594dc4ee0/twin-posthog-linux-arm64"
+          },
+          "release_digest": "sha256:dde594dc4ee03520f6ea84477484536ea3c4cffa4eccfcd7003d4af31f2fb5e9"
         }
       }
     },
